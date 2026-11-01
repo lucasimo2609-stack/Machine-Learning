@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/27495548/README.md)
 # 🤖 Machine Learning Algorithms — Google Colab Notebooks
 
 This repository contains hands-on implementations of classic Machine Learning algorithms, written from scratch in Python and designed to run on **Google Colab**.  
@@ -11,7 +10,7 @@ Each notebook includes step-by-step explanations, visualisations, and a comparis
 ```
 ├── knn_synthetic.ipynb       # K-Nearest Neighbours on a synthetic dataset
 ├── kmeans_iris_colab.ipynb   # K-Means Clustering on the Iris dataset
-├── iris.csv                  # Iris dataset (required for kmeans_iris_colab.ipynb)
+├── Iris.csv                  # Iris dataset (required for kmeans_iris_colab.ipynb)
 └── README.md
 ```
 
@@ -21,13 +20,15 @@ Each notebook includes step-by-step explanations, visualisations, and a comparis
 
 ### 1. K-Nearest Neighbours (KNN) — `knn_synthetic.ipynb`
 
-An implementation of the **K-Nearest Neighbours** classification algorithm applied to a **synthetic dataset** generated with `make_classification` from scikit-learn.
+An implementation of the **K-Nearest Neighbours** classification algorithm applied to a **synthetic 3D dataset** generated with `make_blobs` from scikit-learn.
 
 **What the notebook covers:**
-- Synthetic dataset generation and visualisation
-- KNN implemented from scratch using Euclidean distance
-- Effect of varying K on decision boundaries
+- Theory: distance measures and the role of K
+- Synthetic 3D dataset generation and interactive 3D visualisation
+- Preprocessing: train/test split and normalisation
+- KNN implemented from scratch
 - Comparison with scikit-learn's `KNeighborsClassifier`
+- Choosing K with a validation curve
 - Evaluation: accuracy, confusion matrix, classification report
 
 **Dataset:** Generated at runtime — no external file required.
@@ -88,15 +89,15 @@ In the Iris dataset, *Setosa* is perfectly separable and produces a near-ideal b
 - Comparison with scikit-learn's `KMeans`
 - Metrics: Adjusted Rand Index, confusion matrix, classification report
 
-**Dataset:** `iris.csv` — **download it from this repository** and upload it to your Google Drive before running the notebook.
+**Dataset:** `Iris.csv` — **download it from this repository** and upload it to your Google Drive before running the notebook.
 
 **How to run:**
-1. Download `iris.csv` from this repository
-2. Upload it to your Google Drive (e.g. `MyDrive/iris.csv`)
+1. Download `Iris.csv` from this repository
+2. Upload it to your Google Drive (e.g. `MyDrive/Iris.csv`)
 3. Open `kmeans_iris_colab.ipynb` in Google Colab
 4. Update the path in the notebook:
    ```python
-   IRIS_PATH = '/content/drive/MyDrive/iris.csv'  # ← adjust if needed
+   IRIS_PATH = '/content/drive/MyDrive/Iris.csv'  # ← adjust if needed
    ```
 5. Run all cells
 
